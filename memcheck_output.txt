@@ -1,0 +1,18 @@
+==195576== Memcheck, a memory error detector
+==195576== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==195576== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==195576== Command: ./bht 2
+==195576== 
+completion time for put phase = 40.059492
+1: 0 keys missing
+0: 0 keys missing
+completion time for get phase = 47.223158
+==195576== 
+==195576== HEAP SUMMARY:
+==195576==     in use at exit: 0 bytes in 0 blocks
+==195576==   total heap usage: 4 allocs, 4 frees, 4,656 bytes allocated
+==195576== 
+==195576== All heap blocks were freed -- no leaks are possible
+==195576== 
+==195576== For lists of detected and suppressed errors, rerun with: -s
+==195576== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
